@@ -39,7 +39,7 @@ jobs:
         run: STREAM=${{ matrix.stream }} just unittest
       - name: Upload unittest logs
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: test-suite-log-PR-${{ github.event.number }}-${{ matrix.stream }}
           path: target/unittest
@@ -68,7 +68,7 @@ jobs:
         run: STREAM=${{ matrix.stream }} just test-tmt
       - name: Archive TMT logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tmt-log-PR-${{ github.event.number }}-${{ matrix.stream }}
           path: /var/tmp/tmt
