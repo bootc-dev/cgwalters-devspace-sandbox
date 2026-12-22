@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2
       - name: Cache Dependencies
-        uses: Swatinem/rust-cache@ce325b60658c1b38465c06cc965b79baf32c1e72
+        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926
       - name: Install just
         run: dnf install -y just
       - name: cargo fmt (check)
@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2
       - name: Cache Dependencies
-        uses: Swatinem/rust-cache@ce325b60658c1b38465c06cc965b79baf32c1e72
+        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926
       - name: Build
         run: cargo test --no-run
       - name: Run tests
@@ -55,7 +55,7 @@ jobs:
           fetch-depth: 0
           submodules: true
       - name: Cache Dependencies
-        uses: Swatinem/rust-cache@ce325b60658c1b38465c06cc965b79baf32c1e72
+        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926
       - name: Build libostree
         run: ./ci/build.sh
       - name: Install libostree
