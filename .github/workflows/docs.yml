@@ -28,7 +28,7 @@ jobs:
     container: quay.io/coreos-assembler/fcos-buildroot:testing-devel
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: GH actions checkout post
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"

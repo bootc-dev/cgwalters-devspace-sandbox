@@ -28,7 +28,7 @@ jobs:
       matrix:
         stream: [stream9, stream10]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: bootc-dev/actions/bootc-ubuntu-setup@main
@@ -52,7 +52,7 @@ jobs:
       matrix:
         stream: [stream9, stream10]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: bootc-dev/actions/bootc-ubuntu-setup@main
